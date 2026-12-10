@@ -1,6 +1,6 @@
 # Flagging Serious Medical Device Harm from FDA Adverse Event Reports
  
-**Presentation video:** _link coming soon_
+**Presentation video:** https://youtu.be/hPmbsyltL7M
  
 ## How to build and run
  
